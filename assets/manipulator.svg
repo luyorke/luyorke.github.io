@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 332" fill="none">
+  <title>Tabletop manipulator and grasp target</title>
+  <defs>
+    <pattern id="s" width="23" height="23" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#bacde3"/>
+    </pattern>
+    <linearGradient id="mask">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".13" stop-color="white"/>
+      <stop offset=".9" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade"><rect width="440" height="332" fill="url(#mask)"/></mask>
+    <linearGradient id="body" x2=".3" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#e0efff"/>
+    </linearGradient>
+    <linearGradient id="violet">
+      <stop stop-color="#e9deff"/><stop offset=".72" stop-color="#c7b3fc"/><stop offset="1" stop-color="#af97ea"/>
+    </linearGradient>
+    <g id="hub" stroke-width="1.8">
+      <circle r="20" fill="#f5faff"/>
+      <circle r="14.5" fill="#dbeaff"/>
+      <circle r="6.5" fill="#fff"/>
+      <path d="M-2.4 0h4.8M0-2.4v4.8M-12-12l2 2m20 20 2 2M-12 12l2-2m20-20 2-2" stroke-width="1.35"/>
+    </g>
+  </defs>
+  <path fill="url(#s)" mask="url(#fade)" d="M0 16h440v292H0z"/>
+  <g stroke="#6592c8" stroke-width="1.25">
+    <path d="M35 282h369M56 289h153M281 289h98"/>
+    <path d="M57 185a119 119 0 0 1 126-69M110 35a233 233 0 0 1 230 94" stroke-dasharray="5 6"/>
+    <path d="M178 110v12m-6-6h12M59 177v13m-6-6h12M238 179v13m-6-6h12M87 47v12m-6-6h12"/>
+    <path d="M140 235V104M80 138l128 153M322 120V283" stroke-dasharray="3 5"/>
+  </g>
+  <g stroke="#174f93" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M77 277l12-11h100l13 11v5H77z" fill="#adcef3"/>
+    <path d="M80 277h119M98 266v-16l16-7h49l17 7v16z" fill="url(#body)"/>
+    <path d="M99 251h81M110 259h37m16 0h7"/>
+    <rect x="111" y="204" width="56" height="39" rx="5" fill="#91b9ed"/>
+    <path d="M129 240l-18-24L60 112l13-14 14-4 62 99z" fill="#93b9e8"/>
+    <path d="M136 234 68 125q-14-29 12-36 13-3 25 16l58 99z" fill="url(#body)"/>
+    <path d="m95 130 36 59m-45-57 35 59" stroke="#6093ce" stroke-width="1.5"/>
+    <path d="M75 104q-3-29 25-30l173-25 15 19-178 44z" fill="#91b9ed"/>
+    <path d="M94 86 276 48q20-4 21 14 3 14-14 18L100 118z" fill="url(#body)"/>
+    <path d="m120 93 131-27-5 8-125 26z" fill="#c2daf8" stroke-width="1.4"/>
+    <path d="M128 204C62 129 22 70 126 61l124-19c31-6 58-3 67 43" stroke="#1d5a9b" stroke-width="2.4"/>
+    <path d="M132 78l4 7m-2-8 4 7m91-25 3 6m-1-7 4 7"/>
+    <path d="m264 73 11-23 16-2 48 59-23 24z" fill="#a2c6f2"/>
+    <path d="m269 77 21-18 45 54-22 14z" fill="url(#body)"/>
+    <path d="m291 78 18 23"/>
+    <rect x="297" y="109" width="50" height="40" rx="4" fill="#a5c9f6"/>
+    <path d="M305 130h34v29h-34z" fill="url(#body)"/>
+    <path d="M310 152h24M298 159h48v8h-48z" fill="#afcdf0"/>
+    <path d="M288 167h68v13h-68z" fill="url(#body)"/>
+    <path d="M294 180h11l-12 20v21h-8v-25zM350 180h-11l12 20v21h8v-25z" fill="#b6d5f7"/>
+    <path d="M295 211v10m54-10v10" stroke-width="3"/>
+    <use href="#hub" x="140" y="216"/>
+    <use href="#hub" x="88" y="108"/>
+    <use href="#hub" transform="translate(280 65) scale(.87)"/>
+    <use href="#hub" transform="translate(322 118) scale(.78)"/>
+  </g>
+  <g stroke="#7151b3" stroke-width="1.8">
+    <path d="M306 234h32v8q0 4 4 10v25q0 5-6 5h-28q-6 0-6-5v-25q4-6 4-10z" fill="url(#violet)"/>
+    <rect x="304" y="228" width="36" height="10" rx="3" fill="#bda5f0"/>
+    <path d="M308 242h28m-28 11v21" stroke="#fff"/>
+    <path d="M322 190v32m-8-16h16" stroke-dasharray="3 3"/>
+    <circle cx="322" cy="206" r="5.7"/>
+  </g>
+</svg>
